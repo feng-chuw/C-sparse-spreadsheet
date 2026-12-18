@@ -1,6 +1,6 @@
 # Sparse Sheet
 
-**Chuwei Feng (冯楚惟)** · C++17 and Qt Widgets · Independent data structures project
+C++17 and Qt Widgets · Independent data structures project
 
 A small desktop spreadsheet with a cross-linked index for nonempty cells. A follow-up experiment asks when visiting only occupied coordinates is faster than scanning a contiguous array. On a 512 × 512 synthetic grid, the index was faster at 5% occupancy and slower at 10%, even though it still visited roughly one tenth of the positions.
 
